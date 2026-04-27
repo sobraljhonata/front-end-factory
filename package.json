@@ -1,0 +1,16 @@
+{
+  "name": "frontend-factory",
+  "private": true,
+  "description": "Gerador de projetos React + Vite alinhado ao Project Factory (Web Core Contract).",
+  "workspaces": [
+    "cli"
+  ],
+  "scripts": {
+    "build:cli": "npm run build --workspace=@frontend-factory/cli",
+    "test:cli": "npm run test --workspace=@frontend-factory/cli",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
